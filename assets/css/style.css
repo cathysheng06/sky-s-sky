@@ -354,3 +354,4 @@ footer.band { padding-block: 2.6rem; color: var(--ink-soft); font-family: var(--
   .row { flex-direction: column; gap: .15rem; }
   .row-k { flex-basis: auto; }
 }
+.essay-body .essay-break { text-align: center; color: var(--ink-soft); letter-spacing: .3em; margin: 1.6rem 0; }
